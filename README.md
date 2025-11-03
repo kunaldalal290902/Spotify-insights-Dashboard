@@ -25,7 +25,7 @@ This Power BI project analyzes **Spotify Albums Data**, providing actionable ins
 
 ---
 
-## 🎯 Business Requirements & Insights
+## 🎯 Business Requirements 
 
 ### 🎵 **Albums Analysis**
 
@@ -115,9 +115,7 @@ An interactive, dynamic grid offering granular insight into Spotify data.
 
 ---
 
-## 💡 Insights Example
-
-Here’s a refined **6–8 point executive summary** combining all panels and metrics clearly and concisely:
+## 💡 Insights 
 
 ---
 
